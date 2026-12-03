@@ -1,0 +1,27 @@
+# Compiled Java / build output
+*.class
+target/
+build/
+out/
+bin/
+.gradle/
+
+# Packaged artifacts
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
